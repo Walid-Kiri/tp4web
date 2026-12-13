@@ -1,0 +1,1 @@
+Pour ce TP je n'ai pas eu recours à l'IA
